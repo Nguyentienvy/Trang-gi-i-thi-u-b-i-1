@@ -1,1 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tổng Hợp Bài 1 HTML</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f0f4f8; color: #333; }
+    header { background: #2c3e50; color: white; text-align: center; padding: 24px; }
+    nav { background: #34495e; display: flex; justify-content: center; gap: 20px; padding: 10px; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #f39c12; }
+    main { max-width: 800px; margin: 24px auto; padding: 0 16px; }
+    section { background: white; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+    section h2 { color: #2c3e50; border-left: 4px solid #f39c12; padding-left: 10px; margin-bottom: 12px; }
+    img { width: 100%; border-radius: 6px; margin-top: 10px; }
+    ul { padding-left: 20px; line-height: 2; margin-top: 8px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
+    th { background: #2c3e50; color: white; }
+    tr:nth-child(even) { background: #f9f9f9; }
+    form { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+    label { font-weight: bold; }
+    input, textarea, select { padding: 8px; border: 1px solid #ccc; border-radius: 6px; width: 100%; }
+    button { background: #2c3e50; color: white; padding: 10px; border: none; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #f39c12; }
+    footer { background: #2c3e50; color: #aaa; text-align: center; padding: 16px; margin-top: 24px; }
+  </style>
+</head>
+<body>
 
+  <!-- TODO 1: header + nav -->
+  <header>
+    <h1>🌐 Tổng Hợp Bài 1 HTML</h1>
+    <p>DOCTYPE · head · body · semantic tags</p>
+  </header>
+  <nav>
+    <a href="#gioi-thieu">Giới thiệu</a>
+    <a href="#bang">Bảng</a>
+    <a href="#form">Form</a>
+  </nav>
+
+  <main>
+
+    <!-- TODO 2: main + section + ảnh + danh sách + bảng -->
+    <section id="gioi-thieu">
+      <h2>Giới Thiệu</h2>
+      <p>Trang tổng hợp các thẻ HTML quan trọng trong Bài 1.</p>
+      <img src="https://placehold.co/800x200?text=Anh+minh+hoa" alt="Ảnh minh họa HTML">
+      <h3 style="margin-top:16px;">Các thẻ đã học:</h3>
+      <ul>
+        <li>Thẻ cấu trúc: header, nav, main, footer</li>
+        <li>Thẻ nội dung: h1-h6, p, img, ul, li</li>
+        <li>Thẻ bảng: table, tr, th, td</li>
+        <li>Thẻ form: form, label, input, button</li>
+      </ul>
+    </section>
+
+    <section id="bang">
+      <h2>Bảng Thẻ HTML</h2>
+      <table>
+        <tr><th>Thẻ</th><th>Nhóm</th><th>Chức năng</th></tr>
+        <tr><td>&lt;header&gt;</td><td>Semantic</td><td>Phần đầu trang</td></tr>
+        <tr><td>&lt;nav&gt;</td><td>Semantic</td><td>Điều hướng</td></tr>
+        <tr><td>&lt;main&gt;</td><td>Semantic</td><td>Nội dung chính</td></tr>
+        <tr><td>&lt;footer&gt;</td><td>Semantic</td><td>Phần cuối trang</td></tr>
+        <tr><td>&lt;img&gt;</td><td>Nội dung</td><td>Hiển thị hình ảnh</td></tr>
+      </table>
+    </section>
+
+    <!-- TODO 3: form có label/name -->
+    <section id="form">
+      <h2>Form Liên Hệ</h2>
+      <form>
+        <label for="ten">Họ và tên:</label>
+        <input type="text" id="ten" name="ten" placeholder="Nhập họ tên...">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Nhập email...">
+        <label for="chu-de">Chủ đề:</label>
+        <select id="chu-de" name="chu-de">
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="js">JavaScript</option>
+        </select>
+        <label for="noi-dung">Nội dung:</label>
+        <textarea id="noi-dung" name="noi-dung" rows="4" placeholder="Nhập nội dung..."></textarea>
+        <button type="submit">Gửi</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- TODO 4: footer -->
+  <footer>
+    <p>&copy; 2026 · Tổng Hợp Bài 1 · HTML cơ bản</p>
+  </footer>
+
+</body>
+      </html>
